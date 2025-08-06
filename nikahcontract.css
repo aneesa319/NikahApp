@@ -1,0 +1,85 @@
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f0fdf4;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background-color: #00796b;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Main Content */
+.contract-container {
+  padding: 1.5rem;
+  flex-grow: 1;
+}
+
+.contract-section {
+  background: #e0f2f1;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.contract-section ul {
+  margin: 1rem 0;
+  padding-left: 1.2rem;
+}
+
+.contract-section li {
+  margin-bottom: 0.5rem;
+}
+
+/* Download Button */
+.download-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: #004d40;
+  color: white;
+  padding: 0.75rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.download-btn:hover {
+  background-color: #003d33;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #004d40;
+  padding: 0.75rem 0;
+}
+
+.bottom-nav a {
+  color: #ffffffcc;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.bottom-nav a:hover,
+.bottom-nav a.active {
+  color: #fff;
+  font-weight: bold;
+}

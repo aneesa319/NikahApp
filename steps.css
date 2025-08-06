@@ -1,0 +1,104 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  background-color: #00796b;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Accordion Container */
+.accordion-container {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+/* Accordion Item */
+.accordion {
+  background-color: #e0f2f1;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.accordion:hover {
+  transform: scale(1.01);
+}
+
+/* Accordion Button */
+.accordion-btn {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  background-color: #b2dfdb;
+  color: #004d40;
+  border: none;
+  text-align: left;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.accordion-btn:hover {
+  background-color: #a7dcd6;
+}
+
+/* Accordion Content */
+.accordion-content {
+  background-color: #ffffff;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  padding: 0 1.2rem;
+  font-size: 0.98rem;
+  color: #333;
+  line-height: 1.6;
+  border-top: 1px solid #ccc;
+}
+
+.accordion-content p {
+  padding: 1rem 0;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-around;
+  background-color: #004d40;
+  padding: 0.75rem 0;
+}
+
+.bottom-nav a {
+  color: #ffffffcc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.bottom-nav a.active,
+.bottom-nav a:hover {
+  color: #ffffff;
+  font-weight: bold;
+}

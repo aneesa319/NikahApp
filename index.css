@@ -1,0 +1,123 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.top-header {
+  background-color: #00796b;
+  color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-header h1 {
+  font-size: 1.5rem;
+}
+
+.settings-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Verse Card */
+.verse-card {
+  background-color: #e0f2f1;
+  padding: 1.5rem;
+  margin: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.verse-card .arabic-text {
+  font-size: 1.4rem;
+  color: #004d40;
+  margin-bottom: 0.5rem;
+}
+
+.verse-card .english-text {
+  font-size: 1rem;
+  color: #00695c;
+}
+
+/* Grid Buttons */
+.grid-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  background-color: #e0f2f1;           /* Soft teal background */
+  padding: 1.2rem;
+  text-align: center;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #004d40;                      /* Dark teal text */
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: background 0.2s;
+}
+
+.card:hover {
+  background-color: #b2dfdb;           /* Slightly darker on hover */
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Bottom Navigation */
+.bottom-nav {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-around;
+  background-color: #004d40;
+  padding: 0.75rem 0;
+}
+
+.bottom-nav a {
+  color: #ffffffcc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.bottom-nav a.active,
+.bottom-nav a:hover {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.centered-card-wrapper {
+  display: flex;
+  justify-content: center;
+  grid-column: 1 / -1; /* Span entire row of the grid */
+}
+
+
+

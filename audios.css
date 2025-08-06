@@ -1,0 +1,73 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  background-color: #00796b;
+  color: white;
+  padding: 1.2rem;
+  text-align: center;
+  font-size: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Main Content */
+main {
+  padding: 1.5rem;
+  flex-grow: 1;
+}
+
+/* Individual Audio Item */
+.audio-item {
+  background-color: #e0f2f1;
+  border-left: 6px solid #00796b;
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.audio-item h3 {
+  font-size: 1.2rem;
+  color: #004d40;
+  margin-bottom: 0.5rem;
+}
+
+.audio-item audio {
+  width: 100%;
+  outline: none;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  background-color: #004d40;
+  padding: 0.75rem 0;
+}
+
+.bottom-nav a {
+  color: #ffffffcc;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.bottom-nav a.active,
+.bottom-nav a:hover {
+  color: #ffffff;
+  font-weight: bold;
+}
